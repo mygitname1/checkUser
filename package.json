@@ -1,0 +1,23 @@
+{
+  "name": "douyin-live-assistant",
+  "version": "1.0.0",
+  "description": "抖音直播辅助工具 - 监听观众停留时间并触发提醒",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "douyin",
+    "live",
+    "assistant"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0 <=18.x"
+  }
+}

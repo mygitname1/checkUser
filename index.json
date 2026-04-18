@@ -1,0 +1,12 @@
+{
+  "roomId": "7575159572139297576",
+  "stayTimeThreshold": 60000,
+  "triggerKey": " ",
+  "alertMessageTemplate": "{username} 送出等待特效",
+  "alertTitle": "直播提醒",
+  "keyModifiers": [],
+  "enableKeyPress": true,
+  "enableAlert": true,
+  "douyinCookie": "请在此处填写你的抖音Cookie",
+  "useSimulatedData": false
+}
